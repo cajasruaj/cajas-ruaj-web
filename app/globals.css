@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif", Georgia, serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+}
+
+@layer base {
+  :root {
+    --primary: #735c00;
+    --primary-light: #e9c349;
+    --primary-container: #fff8e1;
+    --secondary: #1a2340;
+    --secondary-light: #2e3f6e;
+    --surface: #fcf9f6;
+    --surface-low: #f6f3f0;
+    --surface-lowest: #ffffff;
+    --on-surface: #1c1b1f;
+    --outline-variant: #cac4d0;
+  }
+
+  * {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--surface);
+    color: var(--on-surface);
+    font-family: "Manrope", system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Noto Serif", Georgia, serif;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(252, 249, 246, 0.72);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+
+  .glass-dark {
+    background: rgba(26, 35, 64, 0.72);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+
+  .glass-gold {
+    background: rgba(233, 195, 73, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(233, 195, 73, 0.25);
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, #9A7B00 0%, #C9A227 100%);
+    color: white;
+    font-family: "Manrope", sans-serif;
+    font-weight: 600;
+    border-radius: 1.5rem;
+    padding: 0.875rem 2rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 20px rgba(201, 162, 39, 0.3);
+    letter-spacing: 0.03em;
+  }
+
+  .btn-primary:hover {
+    box-shadow: 0 8px 32px rgba(233, 195, 73, 0.5);
+    filter: brightness(1.08);
+  }
+
+
+  .section-surface {
+    background-color: var(--surface);
+  }
+
+  .section-surface-low {
+    background-color: var(--surface-low);
+  }
+
+  .divider-gold {
+    width: 3rem;
+    height: 2px;
+    background: linear-gradient(90deg, #735c00, #e9c349);
+    border-radius: 1px;
+  }
+
+  .card-lift {
+    background: var(--surface-lowest);
+    border-radius: 1.5rem;
+    box-shadow: 0 2px 24px rgba(28, 27, 31, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .card-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 40px rgba(28, 27, 31, 0.1);
+  }
+
+  .skip-link {
+    position: absolute;
+    top: -100%;
+    left: 1rem;
+    z-index: 9999;
+    padding: 0.75rem 1.5rem;
+    background: #735C00;
+    color: #ffffff;
+    font-family: "Manrope", sans-serif;
+    font-weight: 600;
+    font-size: 0.875rem;
+    border-radius: 0 0 0.75rem 0.75rem;
+    text-decoration: none;
+    transition: top 0.2s ease;
+  }
+
+  .skip-link:focus {
+    top: 0;
+    outline: 3px solid #e9c349;
+    outline-offset: 2px;
+  }
+}

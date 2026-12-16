@@ -17,7 +17,6 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const { scrollY } = useScroll();
   const bgOpacity = useTransform(scrollY, [0, 100], [0, 1]);
-  const logoOpacity = useTransform(scrollY, [0, 80], [0, 1]);
 
   useEffect(() => {
     const handleScroll = () => {

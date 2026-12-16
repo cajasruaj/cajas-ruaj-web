@@ -43,3 +43,6 @@ next-env.d.ts
 # local audit reports & scripts
 lighthouse-report*.json
 /scripts
+
+# Capturas y logs de pruebas con Playwright
+.playwright-mcp/

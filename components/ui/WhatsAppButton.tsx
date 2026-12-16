@@ -30,7 +30,7 @@ export default function WhatsAppButton() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Escribinos por WhatsApp"
-      className="fixed bottom-6 right-6 z-50 block cursor-pointer"
+      className="fixed bottom-3 right-3 md:bottom-6 md:right-6 z-50 block cursor-pointer"
       initial={{ scale: 0, opacity: 0 }}
       animate={{ scale: 1, opacity: 1 }}
       transition={{ delay: 1.5, type: "spring", stiffness: 260, damping: 20 }}
@@ -38,7 +38,7 @@ export default function WhatsAppButton() {
       onMouseLeave={() => setHovered(false)}
     >
       <motion.div
-        className="relative flex items-center overflow-hidden rounded-full"
+        className="relative flex items-center overflow-hidden rounded-full origin-bottom-right scale-[0.82] md:scale-100"
         style={{
           height: ICON,
           background: "#25D366",
